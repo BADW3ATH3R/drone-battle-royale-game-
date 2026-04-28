@@ -1,0 +1,50 @@
+.canvas {
+  background-color: black;
+  border: 1px solid #00ffcc;
+}
+
+.hud {
+  color: #00ffcc;
+  font-family: 'Roboto', sans-serif;
+}
+
+.drone-selection {
+  background-color: rgba(0, 0, 0, 0.7);
+  border: 2px solid #00ffcc;
+  padding: 10px;
+  margin: 10px;
+}
+
+.health-bar {
+  background-color: red;
+  width: 100%;
+  height: 20px;
+}
+
+.ammo-counter {
+  color: #00ffcc;
+}
+
+.ability-timer {
+  color: orange;
+}
+
+.weapon-indicator {
+  font-weight: bold;
+  color: #ffcc00;
+}
+
+.safe-zone {
+  border: 2px dashed #00ffcc;
+  border-radius: 50%;
+}
+
+.game-over {
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #ff0000;
+  font-size: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
